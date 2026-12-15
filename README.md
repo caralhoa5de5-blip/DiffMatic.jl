@@ -1,12 +1,32 @@
 # DiffMatic.jl
 
-[![Documentation](https://img.shields.io/badge/docs-stable-blue.svg)](https://asterycs.github.io/DiffMatic.jl/stable)
-[![Documentation](https://img.shields.io/badge/docs-dev-blue.svg)](https://asterycs.github.io/DiffMatic.jl/dev)
-[![Run tests](https://github.com/asterycs/DiffMatic.jl/actions/workflows/tests.yml/badge.svg)](https://github.com/asterycs/DiffMatic.jl/actions/workflows/tests.yml)
-[![codecov](https://codecov.io/gh/asterycs/DiffMatic.jl/graph/badge.svg?token=XIVXM5EPAC)](https://codecov.io/gh/asterycs/DiffMatic.jl)
-[![Aqua QA](https://raw.githubusercontent.com/JuliaTesting/Aqua.jl/master/badge.svg)](https://github.com/JuliaTesting/Aqua.jl)
+Symbolic differentiation of vector/matrix/tensor expressions in Julia.
 
-## Symbolic differentiation of vector/matrix/tensor expressions in Julia
+## Table of contents
+
+- [Overview](#overview)
+- [Installation](#installation)
+- [Usage](#usage)
+- [License](#license)
+
+## Overview
+
+DiffMatic.jl is a library for differentiating vector, matrix and tensor expressions symbolically. Documentation is available for the [stable](https://asterycs.github.io/DiffMatic.jl/stable) and [dev](https://asterycs.github.io/DiffMatic.jl/dev) versions.
+
+The implementation is based on the ideas presented in
+
+> S. Laue, M. Mitterreiter, and J. Giesen.
+> Computing Higher Order Derivatives of Matrix and Tensor Expressions, NeurIPS 2018.
+
+## Installation
+
+Installation from the general registry:
+
+```julia
+using Pkg; Pkg.add("DiffMatic")
+```
+
+## Usage
 
 ### Example
 
@@ -90,17 +110,6 @@ end
 - Standard notation output: `tr`, `diag`, `diagm`, `sum`, `vec(1)`, `⊙` (element-wise
   product) and `⊘` (element-wise division)
 
-### Installation
+## License
 
-Installation from the general registry:
-
-```julia
-using Pkg; Pkg.add("DiffMatic")
-```
-
-### Acknowledgements
-
-The implementation is based on the ideas presented in
-
-> S. Laue, M. Mitterreiter, and J. Giesen.
-> Computing Higher Order Derivatives of Matrix and Tensor Expressions, NeurIPS 2018.
+This project is licensed under MPL-2.0. See [LICENSE](LICENSE) for details.
